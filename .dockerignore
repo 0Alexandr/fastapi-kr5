@@ -1,0 +1,46 @@
+# ============================================================
+# ЗАДАНИЕ 2 — .dockerignore
+# ============================================================
+# Файлы и директории, которые НЕ копируются в Docker-образ
+
+# Виртуальное окружение Python
+.venv
+venv
+env
+
+# Git-репозиторий
+.git
+.gitignore
+
+# Кэш Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Кэш pytest
+.pytest_cache
+
+# Кэш mypy / ruff / другие линтеры
+.mypy_cache
+.ruff_cache
+
+# Тесты (не нужны в production-образе)
+tests/
+
+# IDE-настройки
+.vscode
+.idea
+
+# Документация
+*.md
+docs/
+
+# Docker-файлы (не нужны внутри контейнера)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Переменные окружения (безопасность!)
+.env
+.env.*
